@@ -53,13 +53,14 @@ info201 group project fall 2019
      * In two captions, describe how they work [30-100 words]
 
 ### Team Work Commitments 
-### You should document at least the following: (a) Weekly time(s) that everyone in the group can get together for at least 2 hours; (b) Your individual goal(s) for the project and your roles; (c) A commitment on how you will communicate weekly; and (d) An commitment on how you will give each other feedback on working together and how you will address communication challenges or work breakdowns. 
+### (a) Weekly time(s) that everyone in the group can get together for at least 2 hours; (b) Your individual goal(s) for the project and your roles; 
+(c) A commitment on how you will communicate weekly; and (d) An commitment on how you will give each other feedback on working together and how you will address communication challenges or work breakdowns. 
 
 ### Project Questions 
 * If you have any questions or comments about the project, please include them here. 
 
-### References 
-* 
+#### References 
+* https://github.com/fivethirtyeight/data/tree/master/drug-use-by-age
 *
 *
 *
