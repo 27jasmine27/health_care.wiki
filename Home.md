@@ -49,11 +49,11 @@ We will cross reference data gathered on United States heroin addiction usage, a
 
 ## Possible Info Visualizations
 
-![line](images/bar_graph.jpg)
+![line](https://github.com/27jasmine27/health_care/blob/master/images/bar_graph.jpg)
 * Use a line graph to represent frequencies of use of different age groups, and also to possibly illustrate locations of use (small towns, cities, etc.), rates of narcan usage, creation of safe injection sites, and relationships between different age groups using.
 
 
-![map](health_care/tree/master/images/map.jpg)
+![map](https://github.com/27jasmine27/health_care/blob/master/images/map.jpg)
 * We would like to use a map similar to this, but of the United States, where the highest frequencies of use are darkly colored, and possibly a seperate map with coloring to show the different ages and frequencies of heroin usage in various cities. When highlighting or hovering over different colors on the map, we would like it to display socioeconomic factors such as median income.
 
 
