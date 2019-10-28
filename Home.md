@@ -5,7 +5,7 @@
 
 ### Team Members
 * Jiaxian Xiang (Jessie)
-* Christian V Dianco
+* Christian Diangco
 * Adriane Phi
 * Jasmine Kennedy
 
