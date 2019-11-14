@@ -22,7 +22,6 @@ Some of the stakeholders that we are going to focus on are the addicts/users, ci
 
 ### Problem:
 The prevalent use of heroin in certain age groups links to many diseases and deaths. Heroin use has a great impact on young people’s health, therefore, we should spend time focusing on this epidemic. It is a problem that many communities face. For example, heroin use is very prevalent in the Seattle area among the homeless population. Heroin usage is not only physically harmful to their bodies, but also harmful to their mental health as they become addicted to it and actively seek it out.
-Why does it matter?
 
 ## Why does the problem matter?
 The United States has the largest rate of disease burden, with 1,695.55 drug related deaths per 100,000 individuals. (Our World in Data). More and more Americans of various ages are becoming addicted to heroin. We would like to seek a better understanding of the ages and frequencies in which people are using the drug to pinpoint when people are most vulnerable in starting usage, when people often die from usage, and from this information can better understand how to go about solving this problem, who to help, the different ways in which different age groups need to be helped, etc. 
