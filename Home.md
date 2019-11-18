@@ -18,7 +18,7 @@ University of Washington,
 Autumn 2019
 
 ###  Problem Statement:
-Some of the stakeholders that we are going to focus on are the addicts/users, city, and caretakers. The main setting which is affected is the community which we live in where the values and tensions stem from the lives of the users, city budget and access to heroin. Some policies and ethic elements that will arise are concerns about safe injection sites and healthcare coverage.
+The stakeholders that we are going to focus on is lawmakers. This is our main stakeholder because we would like to produce data that influences them to pass bills, which directly effects the heroin users, those around them, and caretakers of these addicts. The main setting which is affected is the community in which we live in where the values and tensions stem from the lives of the users, city budget and access to heroin. Some policies and ethic elements that will arise are concerns about safe injection sites and healthcare coverage.
 
 ### Problem:
 The prevalent use of heroin in certain age groups links to many diseases and deaths. Heroin use has a great impact on young people’s health, therefore, we should spend time focusing on this epidemic. It is a problem that many communities face. For example, heroin use is very prevalent in the Seattle area among the homeless population. Heroin usage is not only physically harmful to their bodies, but also harmful to their mental health as they become addicted to it and actively seek it out.
@@ -30,9 +30,9 @@ The United States has the largest rate of disease burden, with 1,695.55 drug rel
 We will cross reference data gathered on United States heroin addiction usage, along with data on age of heroin use in order to gain insights as to the age groups of those using the most and the age of most frequent users. Using these insights, we can learn about what age groups to focus preventative measures on, who needs the most rehabilitation, and at what age most people are dying from this addiction. 
 
 ## Research Questions:
-* Given the problem situation and your discussion of the problem
 * Do those who start using at an earlier age correlate to a higher frequency in use at an older age?
- * How do location and socio economic factors play into the age and frequency of heroin use? 
+* How do location and socio economic factors play into the age and frequency of heroin use? 
+* What areas and age groups are in most need of help?
 
 ## Possible Data sets:
 #### Drug Use By Age
