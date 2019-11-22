@@ -1,4 +1,5 @@
-# Project code name: Mongo
+# Age and Frequency of Heroin Usage in the United States
+**Project code name: _Mongo_**
 ## 5.0 Technical description of Shiny application
 Our Shiny application was built in R Studio and contains the major components used to create the variety of visualizations used to help us answer our research questions. To begin, we used a heat map to show the extent of heroin overdoses in different states, with color to show the amount of people, frequency, and age. This is particularly useful because it gives a visual aid as to where and what groups of people are in most need of help. Secondly, the next visualization we used was a bar chart. This varied from the heat map because it highlights the various ages of heroin users across the nation. Being able to change the view based on specific age groups allows the user to see the true and unobscured data, whereas the heat map shows the depth and severity of the problem. Lastly, the other map that we used highlights the change in deaths from 2016 until now. This is useful because it highlights the severity and growing issue that needs attention and changes to legislation.
 
