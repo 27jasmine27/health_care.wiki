@@ -97,7 +97,7 @@ Some of the questions that we will be answering through statistical analysis inc
 | Variable Name    | Description    | Data Type    | Measurement Type | 
 | --- | --- | --- | --- |  
 | Location | A U.S. state | string | nominal |
-| category | A conclusion for each state of their change rate | string | nomial | 
+| category | A conclusion for each state of their change rate | string | nominal | 
 | change | Change rate of number of overdose death from 2016-2017 | double | ratio
 | 2016number | Number of overdose death in 2016 | integer | ratio
 | 2016rate | The rate of death from every 100,000 Americans in 2016 | double | ratio
