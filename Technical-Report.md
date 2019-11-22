@@ -92,3 +92,13 @@ Some of the questions that we will be answering through statistical analysis inc
 | 55+ | Number of overdoses for people aged 55+ | integer | ratio
 | Total | Number of overdoses considering all age groups | integer | ratio
 
+- drug_overdose_death_rates
+| Variable Name    | Description    | Data Type    | Measurement Type | 
+| --- | --- | --- | --- |  
+| Location | A U.S. state | string | nominal |
+| category | A conclusion for each state of their change rate | string | nomial | 
+| change | Change rate of number of overdose death from 2016-2017 | double | ratio
+| 2016number | Number of overdose death in 2016 | integer | ratio
+| 2016rate | The rate of death from every 100,000 Americans in 2016 | double | ratio
+| 2017number | Number of overdose death in 2017 | integer | ratio
+| 2017rate | The rate of death from every 100,000 Americans in 2017 | double | ratio
