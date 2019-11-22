@@ -47,8 +47,8 @@ We will cross reference data gathered on United States heroin addiction usage, a
     - The data set include the change rage and number of deaths from 2016 to 2017, each observation presents 
       different states.
     - 52 observations, 18 variables
-    - Strengths: include change rate according to different places, can address more attention to states where 
-      the situation was getting worse
+    - Strengths: representing different change rate in different color and darkness , can address more attention 
+      to states where the situation was getting worse
     - Weaknesses: only include data from 2016 to 2017 and missing data from some states
 
 ## 4.0 Information Visualizations
