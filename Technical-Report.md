@@ -93,6 +93,7 @@ Some of the questions that we will be answering through statistical analysis inc
 | Total | Number of overdoses considering all age groups | integer | ratio
 
 - drug_overdose_death_rates
+
 | Variable Name    | Description    | Data Type    | Measurement Type | 
 | --- | --- | --- | --- |  
 | Location | A U.S. state | string | nominal |
