@@ -1,5 +1,55 @@
 # Age and Frequency of Heroin Usage in the United States
 **Project code name: _Mongo_**
+
+**Team Members**
+- Jiaxian Xiang (Jessie)
+- Christian Diangco
+- Adriane Phi
+- Jasmine Kennedy  
+
+**Affiliation**  
+Info-201: Technical Foundations of Informatics  
+The Information School  
+University of Washington  
+Autumn 2019  
+
+## 1.0 Introduction
+###  Problem Statement:
+The stakeholders that we are going to focus on is lawmakers. This is our main stakeholder because we would like to produce data that influences them to pass bills, which directly effects the heroin users, those around them, and caretakers of these addicts. The main setting which is affected is the community in which we live in where the values and tensions stem from the lives of the users, city budget and access to heroin. Some policies and ethic elements that will arise are concerns about safe injection sites and healthcare coverage.
+
+### Problem:
+The prevalent use of heroin in certain age groups links to many diseases and deaths. Heroin use has a great impact on young people’s health, therefore, we should spend time focusing on this epidemic. It is a problem that many communities face. For example, heroin use is very prevalent in the Seattle area among the homeless population. Heroin usage is not only physically harmful to their bodies, but also harmful to their mental health as they become addicted to it and actively seek it out.
+
+### Why does the problem matter?
+The United States has the largest rate of disease burden, with 1,695.55 drug related deaths per 100,000 individuals (Our World in Data). More and more Americans of various ages are becoming addicted to heroin. We would like to seek a better understanding of the ages and frequencies in which people are using the drug to pinpoint when people are most vulnerable in starting usage, when people often die from usage, and from this information can better understand how to go about solving this problem, who to help, the different ways in which different age groups need to be helped, etc. 
+
+### How will you address the problem?
+We will cross reference data gathered on United States heroin addiction usage, along with data on age of heroin use in order to gain insights as to the age groups of those using the most and the age of most frequent users. Using these insights, we can learn about what age groups to focus preventative measures on, who needs the most rehabilitation, and at what age most people are dying from this addiction. 
+
+
+## 2.0 Research Questions
+- Do those who start using at an earlier age correlate to a higher frequency in use at an older age?
+- What areas are in most need of help?
+- How does age affect frequency of heroin use?
+
+## 3.0 The Data Sets
+- Opiod Overdose Deaths by Age Group - Kaiser Family Foundation
+    - https://www.kff.org/other/state-indicator/opioid-overdose-deaths-by-age-group/
+    - Each observation is the number of overdose deaths for each age group in a certain state in 2017.
+      Variables are each age group. There is also a location variable that stores all the states.
+    - 51 observations, 7 variables
+    - Strengths: includes people of all ages, easy to read/understand
+    - Weaknesses: missing data for some states
+    - Had to change full state names into abbreviated versions to create map. Map colors states with missing values grey.
+- Our World in Data
+
+## 4.0 Information Visualizations
+- Opioid Overdoses by Age Group - Heatmap
+     - Can easily see the number of overdoses for each state
+     - Can see how the most problematic areas change with each age group
+- Numbers of Deaths - Dot Plot
+- Death Change Rate Map
+
 ## 5.0 Technical description of Shiny application
 Our Shiny application was built in R Studio and contains the major components used to create the variety of visualizations used to help us answer our research questions. To begin, we used a heat map to show the extent of heroin overdoses in different states, with color to show the amount of people, frequency, and age. This is particularly useful because it gives a visual aid as to where and what groups of people are in most need of help. Secondly, the next visualization we used was a bar chart. This varied from the heat map because it highlights the various ages of heroin users across the nation. Being able to change the view based on specific age groups allows the user to see the true and unobscured data, whereas the heat map shows the depth and severity of the problem. Lastly, the other map that we used highlights the change in deaths from 2016 until now. This is useful because it highlights the severity and growing issue that needs attention and changes to legislation.
 
@@ -18,3 +68,17 @@ We each worked on individual elements of the project (one person working on the 
 (4) What questions, if any, will you be answering with statistical analysis?  
 
 Some of the questions that we will be answering through statistical analysis include: The rate of heroin usage by age, and the frequency of use, across states Rate of heroin related deaths by age group Change in heroin related deaths across the country from 2016 until 2018
+
+## Appendix 1: Data Dictionary
+- overdose_age_groups_state  
+
+| Variable Name    | Description    | Data Type    | Measurement Type |  
+| --- | --- | --- | --- |  
+| Location | A U.S. state | string | nominal |
+| 0-24 | Number of overdoses for people aged 0-24 | integer | ratio
+| 25-34 | Number of overdoses for people aged 25-34 | integer | ratio
+| 35-44 | Number of overdoses for people aged 35-44 | integer | ratio
+| 45-54 | Number of overdoses for people aged 45-54 | integer | ratio
+| 55+ | Number of overdoses for people aged 55+ | integer | ratio
+| Total | Number of overdoses considering all age groups | integer | ratio
+
