@@ -40,8 +40,16 @@ We will cross reference data gathered on United States heroin addiction usage, a
     - 51 observations, 7 variables
     - Strengths: includes people of all ages, easy to read/understand
     - Weaknesses: missing data for some states
-    - Had to change full state names into abbreviated versions to create map. Map colors states with missing values grey.
-- Our World in Data
+    - Had to change full state names into abbreviated versions to create map. Map colors states with missing 
+      values grey.
+- Heroin Overdose Data
+    - https://www.cdc.gov/drugoverdose/data/heroin.html
+    - The data set include the change rage and number of deaths from 2016 to 2017, each observation presents 
+      different states.
+    - 52 observations, 18 variables
+    - Strengths: include change rate according to different places, can address more attention to states where 
+      the situation was getting worse
+    - Weaknesses: only include data from 2016 to 2017 and missing data from some states
 
 ## 4.0 Information Visualizations
 - Opioid Overdoses by Age Group - Heatmap
