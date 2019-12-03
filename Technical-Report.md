@@ -26,9 +26,7 @@ The United States has the largest rate of disease burden, with 1,695.55 drug rel
 ### How will you address the problem?
 We will cross reference data gathered on United States heroin addiction usage, along with data on age of heroin use in order to gain insights as to the age groups of those using the most and the age of most frequent users. Using these insights, we can learn about what age groups to focus preventative measures on, who needs the most rehabilitation, and at what age most people are dying from this addiction. 
 
-
 ## 2.0 Research Questions
-- Do those who start using at an earlier age correlate to a higher frequency in use at an older age?
 - What areas are in most need of help?
 - How does age affect frequency of heroin use?
 
@@ -50,6 +48,11 @@ We will cross reference data gathered on United States heroin addiction usage, a
     - Strengths: representing different change rate in different color and darkness , can address more attention 
       to states where the situation was getting worse
     - Weaknesses: only include data from 2016 to 2017 and missing data from some states
+- Plot of drug related deaths from 1999-2015 by state - National Center for Health Statistics
+   - https://www.cdc.gov/nchs/pressroom/sosmap/drug_poisoning_mortality/drug_poisoning.htm
+   - 867 observations, 3 variables
+   - Strengths: Able to see various data points from different states over the course of many different years. 
+   - Weaknesses: Some states were missing data from certain years.
 
 ## 4.0 Information Visualizations
 - Opioid Overdoses by Age Group - Heatmap
