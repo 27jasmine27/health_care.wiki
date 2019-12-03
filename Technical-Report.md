@@ -79,6 +79,10 @@ We each worked on individual elements of the project (one person working on the 
 
 Some of the questions that we will be answering through statistical analysis include: The rate of heroin usage by age, and the frequency of use, across states Rate of heroin related deaths by age group Change in heroin related deaths across the country from 2016 until 2018
 
+## 6.0 Conclusion
+
+## References
+
 ## Appendix 1: Data Dictionary
 - overdose_age_groups_state  
 
@@ -103,3 +107,7 @@ Some of the questions that we will be answering through statistical analysis inc
 | 2016rate | The rate of death from every 100,000 Americans in 2016 | double | ratio
 | 2017number | Number of overdose death in 2017 | integer | ratio
 | 2017rate | The rate of death from every 100,000 Americans in 2017 | double | ratio
+
+## Appendix 2: Reflections
+
+## Appendix 3: Use of Envisioning Cards
