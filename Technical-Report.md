@@ -1,5 +1,7 @@
 # Age and Frequency of Heroin Usage in the United States
 **Project code name: _Mongo_**
+***
+
 
 **Team Members**
 - Jiaxian Xiang (Jessie)
@@ -110,7 +112,8 @@ Some of the questions that we will be answering through statistical analysis inc
 | 2017rate | The rate of death from every 100,000 Americans in 2017 | double | ratio
 
 - drug_induced_deaths_1999-2015
-| Variable Name    | Description    | Data Type    | Measurement Type |  
+
+| Variable Name    | Description    | Data Type    | Measurement Type |
 | --- | --- | --- | --- |  
 | State| A U.S. state | string | nominal |
 | Year | Each year from 1999-2015 | integer | ratio
