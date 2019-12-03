@@ -126,6 +126,7 @@ I learned how to make interactive visuals based on data sets that I wanted to ev
 Jasmine:
 
 Jessie:
+I learned how to use interactive data visualization with shiny and choose appropriate type of chart and map to work on the visualization. I am satisfied that I could finish my part successfully, at first, I am afraid to take on an individual visualization by myself. when I encounter another project in the future, I will give myself confidence and seek for help as much as I can. Moreover, we will plan ahead and do I more perfect project. Through the process of working on the project, I think R is much more helpful for practical use to people’s daily life and I indeed learn a lot about how to do a project.
 
 Christian: 
 
