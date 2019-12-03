@@ -120,6 +120,14 @@ Some of the questions that we will be answering through statistical analysis inc
 | Deaths | Number of overdoses that specific year| integer | ratio
 
 ## Appendix 2: Reflections
+Adriane: 
+I learned how to make interactive visuals based on data sets that I wanted to evaluate and draw conclusions from. Something that I found frustrating was trying to merge all of our work together in the end without accidentally over writing and deleting files. However, it was satisfying was the seeing all of our work together in the end in the final Shiny app and how well it all flowed together. Something that I would do differently in the future is to try to communicate better how we want to tackle a large research project like this and plan accordingly.
+
+Jasmine:
+
+Jessie:
+
+Christian: 
 
 ## Appendix 3: Use of Envisioning Cards
 ***
