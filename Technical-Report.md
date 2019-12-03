@@ -55,14 +55,9 @@ We will cross reference data gathered on United States heroin addiction usage, a
    - Weaknesses: Some states were missing data from certain years.
 
 ## 4.0 Information Visualizations
-- Opioid Overdoses by Age Group - Heatmap
-     - Can easily see the number of overdoses for each state
-     - Can see how the most problematic areas change with each age group
-- Numbers of Deaths - Dot Plot
-- Death Change Rate Map 
-     - Can see the change rate and number of death of each state by putting the mouse on the map
-     - According to the different change of rate, users can see the situations of different state
-     - Why choose this plot? This map can address attention to those states which are most in need of help 
+- In our Opioid Overdoses by Age Group map, we chose to use a heatmap because it allows us to easily see the number of overdoses for each state as well as we can spot which is area is the most problematic with each age group.
+- For our Deaths Over Time graph, we chose to use a trendline/scatter plot because it was easier for us to see the change overtime and the significance of each year. 
+- Our Death Change Rate Map allows us to see the rate of change and the number of death of each state by putting the mouse on the map. According to the different change of rate, users can see the situations of a different state. We chose this plot because it can address attention to those states which are most in need of help.
 
 ## 5.0 Technical description of Shiny application
 Our Shiny application was built in R Studio and contains the major components used to create the variety of visualizations used to help us answer our research questions. To begin, we used a heat map to show the extent of heroin overdoses in different states, with color to show the amount of people, frequency, and age. This is particularly useful because it gives a visual aid as to where and what groups of people are in most need of help. Secondly, the next visualization we used was a bar chart. This varied from the heat map because it highlights the various ages of heroin users across the nation. Being able to change the view based on specific age groups allows the user to see the true and unobscured data, whereas the heat map shows the depth and severity of the problem. Lastly, the other map that we used highlights the change in deaths from 2016 until now. This is useful because it highlights the severity and growing issue that needs attention and changes to legislation.
