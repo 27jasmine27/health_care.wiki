@@ -30,7 +30,9 @@ We will cross reference data gathered on United States heroin addiction usage, a
 
 ## 2.0 Research Questions
 - What areas are in most need of help?
-- How does age affect frequency of heroin use?
+- What areas have the most overdoses for each age group?
+- Which age group is most impacted by heroin use?
+- How has the number of people dying due to heroin use changed over time?
 
 ## 3.0 The Data Sets
 - Opiod Overdose Deaths by Age Group - Kaiser Family Foundation
