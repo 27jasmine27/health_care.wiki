@@ -59,7 +59,7 @@ We will cross reference data gathered on United States heroin addiction usage, a
    - Weaknesses: Some states were missing data from certain years.
 
 ## 4.0 Information Visualizations
-- In our Opioid Overdoses by Age Group map, we chose to use a heatmap because it allows us to easily see the number of overdoses for each state as well as we can spot which is area is the most problematic with each age group.
+- In our Opioid Overdoses by Age Group map, we chose to use a heatmap because it allows us to easily see the number of overdoses for each state as well as which area is the most problematic with each age group.
 - For our Deaths Over Time graph, we chose to use a trendline/scatter plot because it was easier for us to see the change overtime and the significance of each year. 
 - Our Death Change Rate Map allows us to see the rate of change and the number of death of each state by putting the mouse on the map. According to the different change of rate, users can see the situations of a different state. We chose this plot because it can address attention to those states which are most in need of help.
 
