@@ -110,7 +110,7 @@ Some of the questions that we will be answering through statistical analysis inc
 | 2016rate | The rate of death from every 100,000 Americans in 2016 | double | ratio
 | 2017number | Number of overdose death in 2017 | integer | ratio
 | 2017rate | The rate of death from every 100,000 Americans in 2017 | double | ratio
-
+***
 - drug_induced_deaths_1999-2015
 
 | Variable Name    | Description    | Data Type    | Measurement Type |
