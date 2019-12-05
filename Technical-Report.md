@@ -83,8 +83,6 @@ Some of the questions that we will be answering through statistical analysis inc
 
 ## 6.0 Conclusion
 
-## References
-
 ## Appendix 1: Data Dictionary
 - overdose_age_groups_state(2015, 2016, 2017)  
 
