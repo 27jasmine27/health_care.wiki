@@ -133,4 +133,14 @@ I learned how to use interactive data visualization with shiny and choose approp
 Christian: 
 
 ## Appendix 3: Use of Envisioning Cards
-***
+Throughout this project we have made strong efforts to ensure that the people and lives affected by this drug epidemic are not devalued and simply treated as data. From the first document we created with our project plan, we created a diverse group of stakeholders that really grasp the big picture of the problem we are trying to gather data to solve. We thought that including various age groups and states helped to create a very real picture for our intended audience (politicians who need to see the scale of this epidemic). 
+
+**“Stages of Life”** Envisioning Card:
+We also used different age groups to fully encapsulate the range of people affected by this drug epidemic. We think that having the visualization for different age groups makes the data more personal and impactful to the viewer, and preserves the fact that these are real people and real lives being affected. 
+
+**“Political Realities” & “Widespread Use”** Envisioning Cards:
+	We began this project with the goal of creating these visualizations to help persuade politicians to make change, and help the areas that need it the most. With this in mind, we also wanted the visualizations to be clear and concise so that they could be more widely used and understood outside of the realm of urging politicians to elicit change. We also made a large effort to create different types of visualizations that are interactive. The goal of this was to keep the user engaged, and to give them options on the various perspectives they can view this issue through (age, location, overdoses, etc.)
+
+**“One Person, Multiple Roles”** Envisioning Card:
+	When deciding what data set we wanted to use, we wanted to use a data set with multiple years of data to show the increasing trend of drug use and overdoses. After talking as a team, we decided that if we were to use that much data, paired with grouping by age, we could have a long term addict that has been using heroin since a young age, who would be counted in multiple categories and therefore skew the data. We thought it would be more impactful to leave age as a factor, so we decided to use data from 2018 alone. This would result in more accurate results, and a clearer approach to our problem (showing the scale of this issue versus showing the increasing number of addicts). 
+
